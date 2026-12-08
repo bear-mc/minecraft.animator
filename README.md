@@ -4,7 +4,7 @@ A free browser-based animator for Minecraft skins and models. Create and preview
 
 ## Try it online
 
-**[Open Minecraft Animator](https://bear-mc.github.io/minecraft-animator-0.1beta/?v=20261208)**
+**[Open Minecraft Animator](https://bear-mc.github.io/minecraft.animator/)**
 
 ## About
 
