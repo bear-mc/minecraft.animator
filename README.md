@@ -1,11 +1,13 @@
-# 🎬 Minecraft Animator
+# Minecraft Animator
 
-A free, browser-based tool for creating and animating Minecraft skins and models. Create, preview, and export your own animations directly in your browser — no installation required.
+Free browser tool to pose, animate and export Minecraft skins and models — no install needed.
 
-## 🌐 Try it online
+## Website
 
-**[🚀 Open Minecraft Animator]( https://bear-mc.github.io/minecraft.animator/)**
+**https://bear-mc.github.io/minecraft.animator/**
 
-## ✨ About
+Open the live app in your browser: [Minecraft Animator](https://bear-mc.github.io/minecraft.animator/)
 
-Minecraft Animator makes it easy to create Minecraft animations directly in your browser. Perfect for Minecraft creators who want to bring their characters to life.
+## About
+
+Create Minecraft animations in the browser. Load skins, keyframe poses, add mobs and structures, then export GIF, PNG or GLB.
